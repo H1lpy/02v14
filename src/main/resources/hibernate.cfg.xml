@@ -1,0 +1,22 @@
+<hibernate-configuration xmlns="http://www.hibernate.org/xsd/orm/cfg">
+    <session-factory>
+        <property name="hibernate.connection.url">jdbc:postgresql://localhost:5432/postgres</property>
+        <property name="hibernate.connection.username">postgres</property>
+        <property name="hibernate.connection.password">root</property>
+
+        <property name="hibernate.current_session_context_class">thread</property>
+        <property name="hibernate.connection.driver_class">org.postgresql.Driver</property>
+
+        <mapping class="ru.demo.sessia14.model.Patient"/>
+    </session-factory>
+</hibernate-configuration>
+
+
+<!--        CREATE TABLE patients (-->
+<!--        id SERIAL PRIMARY KEY,-->
+<!--        full_name VARCHAR(100) NOT NULL,-->
+<!--        address VARCHAR(100) NOT NULL,-->
+<!--        site_number INT NOT NULL,-->
+<!--        discharge_day INT NOT NULL,-->
+<!--        discharge_month INT NOT NULL-->
+<!--        );-->
